@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Horizons 2026 - Shaping the Future</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <img src="assets/logo.svg" alt="AI Horizons Logo">
+                <span>AI Horizons</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#speakers">Speakers</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#register" class="btn btn-primary">Register</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-background" style="background-image: url('assets/banner.svg');"></div>
+            <div class="container hero-content">
+                <h1>Shaping the Future with <span class="highlight">Artificial Intelligence</span></h1>
+                <p>Join us for a two-day deep dive into the next generation of AI.</p>
+                <div class="event-info">
+                    <div class="info-item">
+                        <img src="assets/calendar.svg" alt="Calendar">
+                        <span>December 15-16, 2026</span>
+                    </div>
+                    <div class="info-item">
+                        <img src="assets/location.svg" alt="Location">
+                        <span>Tech Hub, San Francisco</span>
+                    </div>
+                </div>
+                <div id="countdown" class="countdown">
+                    <div class="time-block"><span id="days">00</span>Days</div>
+                    <div class="time-block"><span id="hours">00</span>Hours</div>
+                    <div class="time-block"><span id="minutes">00</span>Min</div>
+                    <div class="time-block"><span id="seconds">00</span>Sec</div>
+                </div>
+                <a href="#register" class="cta-button">Register Now</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About the Event</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>AI Horizons 2026 is the premier conference for artificial intelligence professionals. We bring together researchers, developers, and industry leaders to explore the boundaries of what's possible with AI.</p>
+                        <p>Experience a curated program of keynote speeches, hands-on workshops, and unparalleled networking opportunities designed to spark innovation and collaboration.</p>
+                    </div>
+                    <div class="highlights">
+                        <div class="highlight-card">
+                            <h3>Keynotes</h3>
+                            <p>Insights from world-renowned AI pioneers.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h3>Workshops</h3>
+                            <p>Deep dives into the latest frameworks and tools.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h3>Networking</h3>
+                            <p>Connect with peers and industry leaders.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="speakers" class="speakers">
+            <div class="container">
+                <h2 class="section-title">Featured Speakers</h2>
+                <div class="speaker-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder">SC</div>
+                        <h3>Dr. Sarah Chen</h3>
+                        <p class="title">Head of AI Research at NeuralTech</p>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder">JW</div>
+                        <h3>James Wilson</h3>
+                        <p class="title">Lead ML Engineer at CloudSystems</p>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder">ER</div>
+                        <h3>Elena Rodriguez</h3>
+                        <p class="title">Ethics in AI Advocate</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="schedule">
+            <div class="container">
+                <h2 class="section-title">Event Schedule</h2>
+                <div class="schedule-tabs">
+                    <button class="tab-btn active" data-day="day1">Day 1 - Dec 15</button>
+                    <button class="tab-btn" data-day="day2">Day 2 - Dec 16</button>
+                </div>
+                <div class="schedule-content" id="day1">
+                    <div class="schedule-item">
+                        <span class="time">09:00</span>
+                        <div class="details">
+                            <h4>Registration & Morning Coffee</h4>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">10:00</span>
+                        <div class="details">
+                            <h4>Opening Keynote: The Future of AGI</h4>
+                            <p>by Dr. Sarah Chen</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">14:00</span>
+                        <div class="details">
+                            <h4>Workshop: NLP Trends in 2025</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="schedule-content hidden" id="day2">
+                    <div class="schedule-item">
+                        <span class="time">10:00</span>
+                        <div class="details">
+                            <h4>Panel Discussion: AI Ethics & Safety</h4>
+                            <p>Moderated by Elena Rodriguez</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">15:00</span>
+                        <div class="details">
+                            <h4>Closing Ceremony & Networking</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="register">
+            <div class="container">
+                <div class="register-card">
+                    <h2 class="section-title">Secure Your Spot</h2>
+                    <form id="registration-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="job-title">Job Title</label>
+                            <input type="text" id="job-title" name="job-title" placeholder="Software Engineer">
+                        </div>
+                        <div class="form-group">
+                            <label for="interests">Interests</label>
+                            <select id="interests" name="interests">
+                                <option value="machine-learning">Machine Learning</option>
+                                <option value="nlp">NLP</option>
+                                <option value="computer-vision">Computer Vision</option>
+                                <option value="ai-ethics">AI Ethics</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn">Complete Registration</button>
+                    </form>
+                    <div id="form-message" class="form-message"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo.svg" alt="AI Horizons Logo">
+                    <span>AI Horizons</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 AI Horizons. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
